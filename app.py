@@ -225,7 +225,7 @@ def classify(ltfa, rtfa, kar, score):
 # ══════════════════════════════════════════════════════════════
 # POSE DETECTION
 # ══════════════════════════════════════════════════════════════
-  def detect_pose(img_bgr):
+def detect_pose(img_bgr):
     h, w    = img_bgr.shape[:2]
     img_rgb = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB)
     with Pose(static_image_mode=True, min_detection_confidence=0.5, model_complexity=1) as p:
