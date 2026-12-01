@@ -68,7 +68,8 @@ A Streamlit web application is developed to provide an interactive interface for
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/jdmadhumita/genu-valgum-detection.git
+cd genu-valgum-detection
 ```
 
 **2. Navigate to the project directory**
