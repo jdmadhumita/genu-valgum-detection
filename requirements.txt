@@ -1,6 +1,6 @@
 streamlit
+numpy<2
 opencv-python-headless
-numpy
 mediapipe
 joblib
 scikit-learn
