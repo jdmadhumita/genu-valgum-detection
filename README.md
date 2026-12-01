@@ -137,4 +137,4 @@ This project is developed for academic and research purposes only. It is not int
 - Tarun SK
 
 **Department of Biomedical Engineering**  
-**Sona College
+**Sona College of Technology**
