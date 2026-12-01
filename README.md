@@ -1,7 +1,8 @@
 # Genu Valgum Detection Using MediaPipe and Machine Learning
 ## Live Demo
 
-[Click here to try Genu Valgum Detection]([YOUR_STREAMLIT_URL](https://genu-valgum-detection-7kugfhjsa2k9jzqwkcazzf.streamlit.app/))
+Click here to try Genu Valgum Detection 
+(https://genu-valgum-detection-7kugfhjsa2k9jzqwkcazzf.streamlit.app/)
 ## Overview
 This project focuses on detecting Genu Valgum (Knock Knees) using computer vision and machine learning techniques.
 
