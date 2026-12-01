@@ -1,38 +1,60 @@
 
-# Genu Valgum Detection Using Computer Vision and Machine Learning
-
-A computer vision and machine learning-based approach for detecting genu valgum using MediaPipe Pose, OpenCV, and Random Forest classification.
+# ValgusAI – Genu Valgum Detection Using Computer Vision and Machine Learning
 
 ## Overview
-This project explores the use of computer vision and machine learning to assess knee alignment from images and video. MediaPipe Pose is used to extract body landmarks, from which biomechanical features are calculated and used for classification.
+ValgusAI is a computer vision-based academic prototype designed to assess knee alignment and identify potential genu valgum using pose estimation and biomechanical analysis.
+
+The application uses MediaPipe Pose to extract body landmarks and calculates biomechanical parameters to assess knee alignment.
+
+## Features
+- Webcam-based image capture
+- Image upload and analysis
+- Pose estimation using MediaPipe
+- Detection of hip, knee and ankle landmarks
+- Tibiofemoral angle calculation
+- Knee lateral deviation analysis
+- Inter-knee-to-ankle ratio calculation
+- Rule-based severity classification
+- Machine learning model integration
+- Visualisation of detected landmarks and assessment results
 
 ## Methodology
-1. **Pose Estimation:** Extracts 33 body landmarks using MediaPipe Pose.
-2. **Feature Extraction:** Calculates biomechanical features, including Q-angle, lateral deviation, and knee alignment ratios.
-3. **Classification:** Uses a Random Forest model to classify knee alignment.
-4. **Prediction Stabilization:** Applies rolling prediction smoothing for more stable video-based results.
+1. Image acquisition through webcam or image upload.
+2. Pose landmark extraction using MediaPipe Pose.
+3. Biomechanical feature calculation.
+4. Rule-based assessment of knee alignment.
+5. Random Forest model integration for prediction confidence when the trained model is available.
+6. Display of assessment results through a Streamlit interface.
 
 ## Technologies Used
 - Python
+- Streamlit
 - MediaPipe Pose
 - OpenCV
 - NumPy
 - Scikit-learn
 - Joblib
-- Streamlit
-
-## Key Features
-- Image-based pose landmark detection
-- Biomechanical feature extraction
-- Q-angle calculation
-- Machine learning-based classification
-- Real-time video processing
+- Pillow
 
 ## Project Structure
-- `pose_test.py` – Video-based knee alignment detection
-- `knee_valgus_model.pkl` – Trained classification model
-- `knee_valgus_scaler.pkl` – Feature scaling model
-- `requirements.txt` – Python dependencies
+- `app.py` – Main Streamlit application
+- `knee_valgus_model.pkl` – Trained machine learning model
+- `knee_valgus_scaler.pkl` – Feature scaler
+- `requirements.txt` – Required dependencies
+
+## How to Run
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
 
 ## Disclaimer
-This is an academic research prototype intended for exploratory knee alignment assessment. It is not a substitute for professional clinical evaluation.
+This project is an academic screening prototype and is not intended to replace professional clinical assessment or diagnosis.
