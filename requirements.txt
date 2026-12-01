@@ -1,7 +1,7 @@
 streamlit
 numpy<2
 opencv-python-headless
-mediapipe
+mediapipe==0.10.14
 joblib
 scikit-learn
 Pillow
