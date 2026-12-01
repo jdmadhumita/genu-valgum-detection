@@ -1,0 +1,7 @@
+
+opencv-python
+numpy
+mediapipe
+joblib
+scikit-learn
+streamlit
